@@ -252,7 +252,7 @@ export default function Home() {
                 </p>
               </div>
             </div>
-            <div className="absolute -bottom-5 -left-2 rounded-2xl border border-line bg-white px-6 py-4 shadow-lg sm:-left-6">
+            <div className="relative mx-auto mt-5 w-fit rounded-2xl border border-line bg-white px-6 py-4 shadow-lg sm:absolute sm:-bottom-5 sm:-left-6 sm:mx-0 sm:mt-0">
               <div className="flex items-center gap-3">
                 <div className="flex h-10 w-10 items-center justify-center rounded-full bg-primary-light text-primary">
                   <svg className="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" aria-hidden="true">
